@@ -1,7 +1,7 @@
 {
   "keyword": "node-based ai workflow api",
   "title": "Node-based AI workflow API matrix: runs, webhooks, idempotency and MCP across 8 canvases",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "runWorkflowViaApi",
@@ -270,11 +270,11 @@
         "selfHost": true
       },
       "live": {
-        "stars": 150363,
-        "lastPush": "2026-12-07T18:59:42Z",
-        "latestRelease": "v0.47.0",
-        "latestReleaseDate": "2026-12-02",
-        "checkedAt": "2026-12-07"
+        "stars": 151346,
+        "lastPush": "2026-12-15T01:21:15Z",
+        "latestRelease": "v0.49.0",
+        "latestReleaseDate": "2026-12-15",
+        "checkedAt": "2026-12-15"
       }
     },
     {
@@ -348,11 +348,11 @@
         "selfHost": true
       },
       "live": {
-        "stars": 213403,
-        "lastPush": "2026-12-07T18:52:04Z",
-        "latestRelease": "n8n@3.4.5",
-        "latestReleaseDate": "2026-12-07",
-        "checkedAt": "2026-12-07"
+        "stars": 214172,
+        "lastPush": "2026-12-15T01:13:32Z",
+        "latestRelease": "n8n@3.5.8",
+        "latestReleaseDate": "2026-12-14",
+        "checkedAt": "2026-12-15"
       }
     }
   ]
